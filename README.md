@@ -7,7 +7,19 @@ Welcome to the pairing exercise for the role of iOS Engineer at Redbubble. We're
 This project is a simple implementation of several basic screens. It contains a home and artwork screens.
 
 - [Design mockups](./mockups)
-- [Style guide](https://redbubble.design/foundations/color)
+
+**Colours** (from the Redbubble design system)
+
+| Use | Hex |
+| --- | --- |
+| Text | `#40354E` |
+| Muted text | `#8C95A5` |
+| Primary | `#FF596F` |
+| Neutral 100 (backgrounds) | `#F2F2F6` |
+| Neutral 200 (borders) | `#D6DADF` |
+| White | `#FFFFFF` |
+
+The font is Montserrat. Weights: 400 regular, 600 bold.
 
 # Next steps...
 
